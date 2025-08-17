@@ -49,8 +49,6 @@ Reach out directly: **[sanketpadhyal3@gmail.com](mailto:sanketpadhyal3@gmail.com
 
 ## 🏆 Credits
 - **Developer:** [@sanketpadhyal](https://github.com/sanketpadhyal)  
-- **Hosting:** [Netlify](https://www.netlify.com/)  
-
 ---
 
 ## 🔗 Live Demo
