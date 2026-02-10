@@ -61,3 +61,6 @@ Reach out directly: **[sanketpadhyal3@gmail.com](mailto:sanketpadhyal3@gmail.com
 **[Click Here to Visit Murphix](https://murphix.netlify.app/)**  
 
 ---
+
+### 📅 Project Information
+Created: Aug 3, 2025
